@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d9c9e9">
+  <title>Nooorrrooro ♡</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="cloud cloud-one" aria-hidden="true"></div>
+  <div class="cloud cloud-two" aria-hidden="true"></div>
+  <div class="stars" aria-hidden="true">✧　·　♡　　✦　·　✧　　♡　·　✦</div>
+
+  <main>
+    <section class="screen hero active" id="welcome">
+      <div class="mini-tag">A LITTLE CORNER MADE JUST FOR YOU</div>
+      <div class="heart-orbit"><span>♡</span></div>
+      <p class="pretitle">for you, Nooorrrooro</p>
+      <h1>Nooorrrooro</h1>
+      <p class="hero-line">I wish we could make memories like these together. ☁️</p>
+      <p class="hero-copy">Until that day comes, here are a few little moments and thoughts I wanted to share with you. 🤍</p>
+      <button class="main-btn" id="openScrapbook">Open it <span>♡</span></button>
+      <div class="signature">a few memories I wish we could make together ♡</div>
+    </section>
+
+    <section class="screen scrapbook" id="scrapbook" aria-label="Scrapbook">
+      <header class="gallery-heading">
+        <span class="mini-tag">LITTLE DAYDREAMS & SOFT MOMENTS</span>
+        <h2>A few little memories <span>♡</span></h2>
+        <p>Every picture holds a little thought. ♡</p>
+      </header>
+      <div class="photo-grid" id="photoGrid" aria-live="polite">
+        <article class="photo-card"><div class="photo-wrap"><img src="3349.jpg" alt="A quiet evening scene"></div><p>Soft evenings 🌙</p></article>
+        <article class="photo-card"><div class="photo-wrap"><img src="3352.jpg" alt="A couple walking through a meadow"></div><p>Sweet little moments ☁️</p></article>
+        <article class="photo-card"><div class="photo-wrap"><img src="3348.jpg" alt="A gentle illustrated moment"></div><p>A little kindness 🤍</p></article>
+      </div>
+      <div class="photo-pagination">
+        <button class="soft-btn" id="prevPhotos" disabled>← Previous</button>
+        <span id="photoPage">1 / 3</span>
+        <button class="soft-btn" id="nextPhotos">Next photos →</button>
+      </div>
+      <div class="gallery-actions">
+        <button class="soft-btn" id="backTop">← Back</button>
+        <button class="main-btn small" id="toLetter">A little note for you ♡</button>
+      </div>
+    </section>
+
+    <section class="screen letter-screen" id="letterScreen">
+      <div class="letter-card">
+        <span class="mini-tag">SOMETHING I WANT YOU TO KNOW</span>
+        <div class="letter-icon">✉</div>
+        <h2>A letter for you ♡</h2>
+        <p>There are a few things I have been wanting to tell you. 🤍</p>
+        <button class="envelope" id="openLetter"><span class="env-heart">♡</span><span class="env-name">For Nooorrrooro</span><span class="env-hint">tap to open</span></button>
+        <button class="soft-btn" id="backGallery">← Back to scrapbook</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="letter-overlay" id="letterOverlay" aria-hidden="true">
+    <article class="letter-modal" role="dialog" aria-modal="true" aria-label="A note for Noor">
+      <button class="close-letter" id="closeLetter" aria-label="Close">×</button>
+      <div class="letter-top">A LETTER FROM ME TO YOU <span>♡</span></div>
+      <div class="letter-paper">
+        <div class="letter-date">Dear Nooorrrooro,</div>
+        <p id="typedLetter"></p>
+        <div class="letter-sign">Always wishing you the loveliest things,<br><span>— with care ♡</span></div>
+      </div>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

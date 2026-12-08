@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c7b4dc"/><stop offset=".48" stop-color="#e4c4df"/><stop offset="1" stop-color="#f4dbe6"/></linearGradient>
+ <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffefe"/><stop offset=".68" stop-color="#fff8fc"/><stop offset="1" stop-color="#eadcf0"/></linearGradient>
+ <linearGradient id="pinkcloud" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8fb"/><stop offset="1" stop-color="#e9cfe3"/></linearGradient>
+ <filter id="soft" x="-30%" y="-40%" width="160%" height="190%"><feGaussianBlur stdDeviation="13"/></filter>
+ <g id="puff" fill="url(#cloud)"><ellipse cx="0" cy="25" rx="100" ry="38"/><circle cx="-54" cy="8" r="42"/><circle cx="-10" cy="-15" r="57"/><circle cx="45" cy="-2" r="49"/><circle cx="82" cy="17" r="33"/></g>
+ <g id="puffpink" fill="url(#pinkcloud)"><ellipse cx="0" cy="25" rx="110" ry="38"/><circle cx="-56" cy="8" r="43"/><circle cx="-9" cy="-15" r="58"/><circle cx="48" cy="-2" r="48"/><circle cx="85" cy="17" r="33"/></g>
+</defs>
+<rect width="1600" height="1000" fill="url(#sky)"/>
+<g opacity=".9" filter="url(#soft)">
+ <use href="#puffpink" transform="translate(120 120) scale(2.4)"/><use href="#puff" transform="translate(730 90) scale(2.2)"/><use href="#puffpink" transform="translate(1450 170) scale(2.5)"/>
+ <use href="#puff" transform="translate(320 480) scale(2.7)"/><use href="#puffpink" transform="translate(1060 430) scale(2.8)"/><use href="#puff" transform="translate(1570 590) scale(2.2)"/>
+ <use href="#puffpink" transform="translate(100 870) scale(2.6)"/><use href="#puff" transform="translate(820 900) scale(2.5)"/><use href="#puffpink" transform="translate(1470 930) scale(2.6)"/>
+</g>
+<g opacity=".98">
+ <use href="#puff" transform="translate(-10 120) scale(1.65)"/><use href="#puffpink" transform="translate(420 40) scale(1.15)"/><use href="#puff" transform="translate(980 115) scale(1.55)"/><use href="#puffpink" transform="translate(1510 160) scale(1.55)"/>
+ <use href="#puffpink" transform="translate(140 490) scale(1.5)"/><use href="#puff" transform="translate(600 420) scale(1.18)"/><use href="#puffpink" transform="translate(1180 500) scale(1.7)"/><use href="#puff" transform="translate(1640 530) scale(1.25)"/>
+ <use href="#puff" transform="translate(-20 900) scale(1.6)"/><use href="#puffpink" transform="translate(520 960) scale(1.45)"/><use href="#puff" transform="translate(1060 900) scale(1.65)"/><use href="#puffpink" transform="translate(1570 920) scale(1.6)"/>
+</g>
+<rect width="1600" height="1000" fill="#e7d5ed" opacity=".08"/>
+</svg>
